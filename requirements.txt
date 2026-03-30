@@ -5,3 +5,4 @@ scipy
 tqdm
 termcolor
 torch
+setuptools <= 81.0
